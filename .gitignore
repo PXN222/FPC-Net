@@ -1,0 +1,33 @@
+# Local datasets and generated artifacts
+Dataset/
+data/
+datasets/
+checkpoints/
+vis/
+runs/
+logs/
+outputs/
+results/
+
+# Model weights and large experiment files
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.npy
+*.npz
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

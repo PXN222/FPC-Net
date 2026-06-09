@@ -1,0 +1,9 @@
+einops
+matplotlib
+numpy
+opencv-python
+pillow
+timm
+torch
+torchvision
+tqdm
